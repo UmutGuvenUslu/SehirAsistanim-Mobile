@@ -47,3 +47,7 @@ proje/lib/
 
 - [Web app (React)](https://github.com/UmutGuvenUslu/SehirAsistanim-Frontend)
 - [Backend (ASP.NET Core)](https://github.com/UmutGuvenUslu/SehirAsistani-Backend)
+
+## License
+
+The source code is available under the [MIT License](LICENSE).
