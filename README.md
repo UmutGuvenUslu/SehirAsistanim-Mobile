@@ -1,32 +1,29 @@
-# 🏙️ Şehir Asistanım – Mobil Arayüz Prototipi
+# Şehir Asistanım – Mobile Prototype
 
-Vatandaşların şehirdeki sorunları harita üzerinden bildirmesini hedefleyen Şehir Asistanım'ın Flutter ile yazılmış mobil arayüz prototipi.
+A Flutter prototype of the mobile interface for Şehir Asistanım ("My City Assistant"), a platform where citizens report problems in their city on a map.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-3.8+-0175C2?logo=dart&logoColor=white)
+> **Status:** Prototype. The screens run on sample data and are not connected to an API yet. Submitting a report, uploading a photo and the AI analysis exist only as interface.
 
-> **Durum:** Prototip. Ekranlar örnek verilerle çalışır; henüz bir API'ye bağlı değildir ve bildirim gönderme, fotoğraf yükleme ile yapay zekâ analizi yalnızca arayüz olarak gösterilir.
+## Screens
 
-## Ekranlar
+- **Home:** summary cards, quick report categories and recent reports
+- **Map:** sample reports on OpenStreetMap, with zoom and a detail card
+- **Report an issue:** a form with photo, category, location and description
+- **Notifications** and **Profile**
 
-- **Ana sayfa:** özet kartları, hızlı bildirim kategorileri ve son bildirimler
-- **Harita:** OpenStreetMap üzerinde örnek bildirimler, yakınlaştırma ve ayrıntı kartı
-- **Sorun bildir:** fotoğraf, kategori, konum ve açıklama formu
-- **Bildirimler** ve **Profil**
+The map uses the device's real location if permission is given.
 
-Cihazın gerçek konumu, izin verildiğinde haritada kullanılır.
+## Packages
 
-## Kullanılan paketler
-
-| Paket | Kullanım |
+| Package | Used for |
 | :--- | :--- |
-| `flutter_map` | Harita |
-| `latlong2` | Koordinatlar |
-| `geolocator` | Konum izni ve cihaz konumu |
+| `flutter_map` | Map |
+| `latlong2` | Coordinates |
+| `geolocator` | Location permission and device location |
 
-## Kurulum
+## Getting started
 
-[Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3.8.1 veya üzeri) gerekir.
+You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) with Dart 3.8.1 or later.
 
 ```bash
 git clone https://github.com/UmutGuvenUslu/SehirAsistanim-Mobile.git
@@ -35,18 +32,18 @@ flutter pub get
 flutter run
 ```
 
-## Proje yapısı
+## Project structure
 
 ```text
 proje/lib/
-├── main.dart            Uygulama girişi ve tema
-├── main_wrapper.dart    Alt menü ve sayfa geçişleri
-├── constants.dart       Ortak sabitler
-├── screens/             Ekranlar
-└── widgets/             Tekrar kullanılan bileşenler
+├── main.dart            Entry point and theme
+├── main_wrapper.dart    Bottom navigation and page switching
+├── constants.dart       Shared constants
+├── screens/             Screens
+└── widgets/             Reusable widgets
 ```
 
-## İlgili projeler
+## Related projects
 
-- [Web arayüzü (React)](https://github.com/UmutGuvenUslu/SehirAsistanim-Frontend)
+- [Web app (React)](https://github.com/UmutGuvenUslu/SehirAsistanim-Frontend)
 - [Backend (ASP.NET Core)](https://github.com/UmutGuvenUslu/SehirAsistani-Backend)
