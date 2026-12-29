@@ -29,8 +29,8 @@ Cihazın gerçek konumu, izin verildiğinde haritada kullanılır.
 [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3.8.1 veya üzeri) gerekir.
 
 ```bash
-git clone https://github.com/UmutGuvenUslu/sehirasistani-flutter.git
-cd sehirasistani-flutter/proje
+git clone https://github.com/UmutGuvenUslu/SehirAsistanim-Mobile.git
+cd SehirAsistanim-Mobile/proje
 flutter pub get
 flutter run
 ```
